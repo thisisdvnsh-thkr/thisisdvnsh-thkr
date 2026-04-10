@@ -1,5 +1,5 @@
 # 💫 About Me:
-Data Science & Analytics projects — <br>building end-to-end ML pipelines <br>and BI dashboards<br><br>Data Science, Machine Learning <br>and Business Intelligence projects<br><br>Advanced Deep Learning and <br>Large Language Model applications<br><br>Generative AI, LLMs and <br>advanced Power BI DAX<br><br>Data Science, Python, SQL, <br>Power BI, Machine Learning <br>and NLP<br><br>I attended an international AI <br>training programme in Kazakhstan <br>during my 2nd year of college
+Data Science & Analytics projects — <br>building end-to-end ML pipelines <br>and BI dashboards<br><br>Data Science, Machine Learning <br>and Business Intelligence projects<br><br>Advanced Deep Learning and <br>Large Language Model applications<br><br>Generative AI, LLMs and <br>advanced Power BI DAX<br><br>Data Science, Python, SQL, <br>Power BI, Machine Learning <br>and NLP<br>
 
 
 ## 🌐 Socials:
