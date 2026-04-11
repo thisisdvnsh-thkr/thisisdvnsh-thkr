@@ -14,11 +14,6 @@ Data Science & Analytics projects — <br>building end-to-end ML pipelines <br>a
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=thisisdvnsh-thkr&theme=radical" />
 </p>
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=thisisdvnsh-thkr&theme=radical" />
-</p>
 
 ---
 [![](https://visitcount.itsvg.in/api?id=thisisdvnsh-thkr&icon=0&color=0)](https://visitcount.itsvg.in)
